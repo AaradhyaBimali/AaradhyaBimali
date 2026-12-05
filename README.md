@@ -1,6 +1,6 @@
 # Hi, I'm Aaradhya Bimali 👋
 
-I'm a computer science student who likes turning course concepts into working
+I'm an Electronic Communication and Information Engineering student who likes turning course concepts into working
 projects — from computer graphics and numerical methods to computer vision and
 small automation scripts.
 
