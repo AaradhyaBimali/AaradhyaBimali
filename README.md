@@ -30,6 +30,7 @@ small automation scripts.
 
 | Repository | Topic |
 |---|---|
+| [**AI5thSemLab**](https://github.com/AaradhyaBimali/AI5thSemLab) | Pandas basics, data normalization, and Python data-science libraries in Jupyter |
 | [**Numerical-Method-Lab**](https://github.com/AaradhyaBimali/Numerical-Method-Lab) | Integration, ODE solvers, Laplace and Poisson equations in Python |
 | [**COA-lab**](https://github.com/AaradhyaBimali/COA-lab) | Binary arithmetic and division algorithms in C |
 | [**CG-lab**](https://github.com/AaradhyaBimali/CG-lab) | DDA, Bresenham, ellipse drawing, and 2D rotation with pygame |
